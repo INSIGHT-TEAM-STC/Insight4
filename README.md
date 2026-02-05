@@ -1,4 +1,4 @@
-# Insight4
+# Insight Team
 Hi, We are Insight team!
 Aspiring Data Analyst
 Insight team is a group trained by Skills to Carrier to specialize in data analysis to drive business insights and growth.
